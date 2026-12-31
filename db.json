@@ -1,0 +1,179 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Wireless Keyboard",
+      "description": "Low-profile wireless keyboard with dual Bluetooth and 2.4GHz connectivity for multi-device desks.",
+      "category": "electronics",
+      "price": 79.99,
+      "inStock": true,
+      "rating": 4.6
+    },
+    {
+      "id": "2",
+      "name": "USB-C Hub",
+      "description": "Compact 7-port USB-C adapter with HDMI output, card readers, and 100W pass-through charging.",
+      "category": "electronics",
+      "price": 49.0,
+      "inStock": true,
+      "rating": 4.4
+    },
+    {
+      "id": "3",
+      "name": "Desk Lamp",
+      "description": "Dimmable LED workspace lamp with adjustable color temperature and glare-free diffusion.",
+      "category": "home",
+      "price": 34.5,
+      "inStock": false,
+      "rating": 4.7
+    },
+    {
+      "id": "4",
+      "name": "Egomic Mouse",
+      "description": "Contoured wireless mouse with quiet clicks and adjustable DPI for long work sessions.",
+      "category": "electronics",
+      "price": 59.99,
+      "inStock": true,
+      "rating": 4.5
+    },
+    {
+      "id": "5",
+      "name": "Ceramic Mug",
+      "description": "Matte-glazed 350ml stoneware mug built for daily coffee or tea and dishwasher cleaning.",
+      "category": "kitchen",
+      "price": 14.0,
+      "inStock": true,
+      "rating": 4.8
+    },
+    {
+      "id": "6",
+      "name": "Monitor Stand",
+      "description": "Anodized aluminum riser that lifts displays to eye level with under-tray accessory storage.",
+      "category": "electronics",
+      "price": 89.0,
+      "inStock": true,
+      "rating": 4.3
+    },
+    {
+      "id": "7",
+      "name": "Notebook A5",
+      "description": "Hardcover A5 dot-grid notebook with 192 thick 120gsm pages suited for fountain pens.",
+      "category": "stationery",
+      "price": 9.5,
+      "inStock": true,
+      "rating": 4.9
+    },
+    {
+      "id": "8",
+      "name": "Webcam 1080p",
+      "description": "Full-HD 60fps desktop camera with autofocus, wide framing, and a sliding privacy shutter.",
+      "category": "electronics",
+      "price": 64.99,
+      "inStock": false,
+      "rating": 4.1
+    },
+    {
+      "id": "9",
+      "name": "Cable Organizer",
+      "description": "Weighted silicone desk clip with 6 slots to keep charging and data cords from slipping.",
+      "category": "accessories",
+      "price": 12.25,
+      "inStock": true,
+      "rating": 4.5
+    }
+  ],
+  "books": [
+    {
+      "id": "10",
+      "title": "Clean Code",
+      "author": "Robert C. Martin",
+      "description": "Practical handbook on naming, functions, refactoring, and writing maintainable software.",
+      "category": "programming",
+      "price": 38.0,
+      "inStock": true,
+      "rating": 4.7
+    },
+    {
+      "id": "12",
+      "title": "Atomic Habits",
+      "author": "James Clear",
+      "description": "Framework for building small daily routines and breaking unproductive habits over time.",
+      "category": "self-help",
+      "price": 18.5,
+      "inStock": true,
+      "rating": 4.8
+    },
+    {
+      "id": "13",
+      "title": "Designing Data-Intensive Applications",
+      "author": "Martin Kleppmann",
+      "description": "Deep dive into storage engines, replication, partitioning, and distributed systems trade-offs.",
+      "category": "programming",
+      "price": 47.99,
+      "inStock": true,
+      "rating": 4.9
+    },
+    {
+      "id": "14",
+      "title": "The Pragmatic Programmer",
+      "author": "Andrew Hunt & David Thomas",
+      "description": "Timeless engineering habits, debugging techniques, and career practices for developers.",
+      "category": "programming",
+      "price": 42.0,
+      "inStock": false,
+      "rating": 4.8
+    },
+    {
+      "id": "15",
+      "title": "Project Hail Mary",
+      "author": "Andy Weir",
+      "description": "Fast-paced sci-fi survival story following an amnesiac astronaut solving orbital mysteries.",
+      "category": "fiction",
+      "price": 16.99,
+      "inStock": true,
+      "rating": 4.9
+    },
+    {
+      "id": "16",
+      "title": "Deep Work",
+      "author": "Cal Newport",
+      "description": "Case for distraction-free focus and structured schedules to produce high-value output.",
+      "category": "productivity",
+      "price": 19.25,
+      "inStock": true,
+      "rating": 4.6
+    },
+    {
+      "id": "17",
+      "title": "Thinking, Fast and Slow",
+      "author": "Daniel Kahneman",
+      "description": "Overview of cognitive biases, intuition, and how people make judgments under uncertainty.",
+      "category": "psychology",
+      "price": 21.0,
+      "inStock": false,
+      "rating": 4.6
+    },
+    {
+      "id": "18",
+      "title": "Refactoring",
+      "author": "Martin Fowler",
+      "description": "Catalog of step-by-step code transformations to improve structure without changing behavior.",
+      "category": "programming",
+      "price": 44.5,
+      "inStock": true,
+      "rating": 4.7
+    },
+    {
+      "id": "19",
+      "title": "Dune part 3",
+      "author": "Frank Herbert",
+      "description": "Epic desert-planet novel blending politics, ecology, religion, and long-game strategy.",
+      "category": "fiction",
+      "price": 15.75,
+      "inStock": true,
+      "rating": 4.8
+    }
+  ]
+}
+
+
