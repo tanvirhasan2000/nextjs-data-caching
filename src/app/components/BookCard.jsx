@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import React from 'react'
 
 const BookCard = ({ book }) => {
@@ -7,8 +8,11 @@ const BookCard = ({ book }) => {
       <div className="card-body">
         <h2 className="card-title">{title}</h2>
         <p>Author: {author}</p>
+        <h2>Price: {price}</h2>
         <div className="card-actions justify-end">
-          <button className="btn btn-primary">Price: {price}</button>
+      <Link href={`/books/${book.id}`} >
+          <button className="btn btn-primary">Details</button>
+        </Link>
         </div>
       </div>
     </div>
