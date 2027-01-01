@@ -1,7 +1,11 @@
+'use client'
 import Link from 'next/link'
-import React from 'react'
+import React, { use, useContext } from 'react'
+import { UserContext } from '../context/UserContext'
 
 const Navbar = () => {
+    const user = useContext(UserContext);
+    console.log(user);
     const links = <>
         <li><Link href='/'>Home</Link></li>
         <li><Link href='/posts'>Posts</Link></li>
